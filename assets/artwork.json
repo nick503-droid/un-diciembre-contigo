@@ -1,0 +1,45 @@
+{
+  "generator": "OpenAI ImageGen, herramienta integrada; sin API ni servicios externos en la web final",
+  "created": "2026-12-11",
+  "style": "Ilustración original de cuento en gouache, gatitos crema y naranja con bufandas rosa y verde",
+  "assets": [
+    {
+      "file": "sprites.png",
+      "use": "Personajes, fantasma y puerta del juego; juez del tribunal",
+      "transparent": true,
+      "layout": "Atlas de dos filas y dos columnas: gatita crema, gatito naranja, fantasma lila y puerta de jardín",
+      "prompt": "Create a high quality 2D storybook game character sprite atlas as ONE square transparent PNG image, a precise 2 by 2 grid of FOUR separate full-body cutout assets, each centered in its own equal square quadrant with wide empty transparent padding and absolutely no overlap across quadrant boundaries. Top left: adorable small cream-white kitten standing front-facing on hind legs, rosy cheeks, tiny dusty rose scarf, soft rounded chibi silhouette, face easy to read at small game sizes. Top right: adorable small caramel orange kitten standing front-facing on hind legs, tiny sage green scarf, same scale, same storybook character style. Bottom left: friendly mischievous tiny lavender ghost puff with two dark eyes, little rounded arms, NOT scary, full body, same scale. Bottom right: rustic small arched wooden garden door with dark teal planks, chunky stone frame and a tiny heart-shaped gold lock, completely isolated full asset including arch. Style: hand-painted polished illustrated children's adventure game, subtly textured gouache, crisp clean silhouettes, warm magical lighting, kawaii without anime clichés, rich warm colors. The atlas must be square, arranged in exact equal 2x2 cells, no ground plane, no background, no text, no labels, no typography, no grid lines, no cast shadows extending to neighbors. Each asset fills around 65 percent of its quadrant. Consistent charming romantic winter game art direction."
+    },
+    {
+      "file": "moon-cats.png",
+      "use": "Portada, disco, universo y encuentro final",
+      "transparent": true,
+      "prompt": "A beautiful polished cutout illustration for a romantic interactive December storybook website. Two adorable tiny chibi kittens, one cream-white with a dusty pink scarf and one caramel-orange with a sage green scarf, sitting close together cuddling on a large golden crescent moon wrapped with tiny warm fairy lights, holding a small red heart together. A few tiny pastel lavender clouds and delicate golden stars around the moon, beautiful natural cozy storybook composition, isolated transparent background. Rich painterly gouache textures with clean elegant edges, delicate rosy cheeks, dark gentle little eyes, warm moon glow, charming and tender but sophisticated, dreamy storybook game key art. Full illustration visible with generous transparent padding, centered landscape composition, no text, no lettering, no typography, no frame, no white background. Aim for a professional indie cozy game illustration with original characters."
+    },
+    {
+      "file": "memories.png",
+      "use": "Cuatro escenas del álbum mientras no se añadan fotos personales",
+      "transparent": false,
+      "layout": "Cuadrícula 2×2 con picnic, café, atardecer y jardín",
+      "prompt": "Create ONE square high-quality storybook illustration contact sheet with EXACTLY four equal square illustrations in a precise 2 by 2 grid, no margins, no gutters, no frames, no text. Each quadrant is an independent romantic cozy memory of the SAME two adorable chibi kittens: one cream-white cat with a dusty pink scarf and one caramel-orange cat with a sage green scarf. Top left: the two kittens sitting together in a little flower meadow having a picnic, charming tiny flowers, dappled afternoon sunshine, pastel green palette. Top right: the two kittens in a warm little cafe sharing two cups of hot cocoa by a rainy window, terracotta and caramel palette. Bottom left: the two kittens watching a sunset from a rooftop with a view of a dreamy tiny town, dusty rose sky, lavender clouds. Bottom right: the two kittens walking together through a magical garden with fairy lights under a twilight sky, teal and gold palette. Polished original hand-painted gouache indie cozy game art, soft tactile textures, sophisticated warm lighting, extremely cute tender expressions, beautiful composition in EACH equal quadrant. Important: exact four cells each taking exactly half the image width and height, clear quadrant separations at the center, do not blend scenes across boundaries. Absolutely no typography or lettering."
+    },
+    {
+      "file": "christmas-garland.png",
+      "use": "Guirnalda de la portada, la pantalla de la canción y la carta de Navidad",
+      "transparent": true,
+      "prompt": "Wide horizontal cutout of a Christmas pine garland for a cozy illustrated storybook website. Real transparency, evergreen spruce and fir needles, cranberry-red berries, gold bulbs, antique gold and burgundy ornaments, and a little dusting of snow. Painterly gouache, no text or frame, generous negative space."
+    },
+    {
+      "file": "christmas-memories.png",
+      "use": "Cuatro postales del álbum de Navidad",
+      "transparent": false,
+      "prompt": "ONE square contact sheet with exactly four equal square illustrations in an exact two by two grid, no padding, no frame, no gutters, no text. Warm cozy Christmas storybook gouache, rich forest green and cranberry, snow lit with old gold bulbs. Each independent quadrant features the SAME pair of cute young chibi kittens, one cream kitten in a rose red scarf and one orange tabby in a sage green scarf, same scale, gentle expressive eyes. Top left: kittens decorating a Christmas tree beside a glowing fireplace, ornaments and paper star. Top right: the kittens holding mugs of cocoa in a Christmas bakery, a gingerbread cookie, snowy window with a pine garland. Bottom left: the kittens sitting under a warm red blanket outside watching a sparkling Christmas star in a snowy dusk, snow-covered cabins in the distance. Bottom right: the kittens exchanging a single wrapped gift under golden fairy lights in a snowy Christmas market. Painterly, expressive, handcrafted fine-grained texture, warm and magical, high quality illustrated Christmas greeting card. Four independent rectangular crops perfectly aligned to the midway point. No writing, no watermarks."
+    },
+    {
+      "file": "christmas-kittens.png",
+      "use": "Ilustración principal de la portada y la carta final",
+      "transparent": true,
+      "prompt": "Wide landscape transparent PNG illustration, isolated original Christmas storybook vignette. TWO adorable original chibi kittens snuggling beneath a richly decorated Christmas tree: one cream kitten with a cranberry red scarf, one caramel orange tabby with a pine green scarf, faces warm and expressive. One little cream envelope sealed with a cranberry red heart between their paws, a tiny selection of beautifully wrapped gifts, a few snow flakes, branches decorated with gold lights and burgundy ornaments. All elements form one connected, cohesive scene with empty transparent margin all around, floating as a web decorative cutout. A rich delicate warm gouache storybook painting with recognizable cats, natural pine botanical detail and glowing warm candlelight, illustrated Christmas card feeling. No lettering, no digits, no border, and truly transparent surrounding the vignette."
+    }
+  ]
+}

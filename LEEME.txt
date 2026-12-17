@@ -1,0 +1,5 @@
+Sube estos archivos y la carpeta assets a la raíz de tu repositorio de GitHub.
+En Settings > Pages elige Deploy from a branch, main y / (root).
+No es necesario instalar ni compilar nada.
+Los días se abren del 19 al 25 de diciembre de 2026, a medianoche de El Salvador.
+El bloqueo es visual: el código y las imágenes están en el navegador.

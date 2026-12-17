@@ -1,0 +1,80 @@
+// Todo el contenido personal se edita aquí. Usa rutas relativas para GitHub Pages.
+export const content = {
+  // Puedes cambiar el título de la portada y el nombre de la pestaña.
+  title: 'Un diciembre contigo',
+  song: {
+    title: 'Just the Two of Us',
+    artist: 'Grover Washington, Jr. feat. Bill Withers',
+    // Ejemplo: 'https://open.spotify.com/track/...' o un enlace de YouTube.
+    url: 'https://www.youtube.com/watch?v=MUOklA5LFz0',
+    videoId: 'MUOklA5LFz0',
+    video: 'video/just-the-two-of-us.mp4',
+    poster: 'video/just-the-two-of-us.webp',
+    // Opcional: archivo propio, por ejemplo './assets/cancion.mp3'.
+    audio: '',
+    note: 'Cuando escucho esta canción, me imagino un ratito contigo en el que el resto del mundo puede esperar. La guardé para abrir nuestro diciembre y pensar en lo bonito que sería compartir más momentos así.',
+    clues: [
+      { label: '¿Por lo que dice?', text: 'Porque hay cosas que una canción dice mejor cuando me faltan las palabras.' },
+      { label: '¿Por cómo me hace sentir?', text: 'Porque a veces basta una melodía para que aparezcas en mi cabeza.' },
+      { label: '¿Por un recuerdo?', text: 'Porque me gustaría que, desde ahora, también fuera un pequeño recuerdo nuestro.' },
+    ],
+  },
+  accusations: [
+    { title: 'Distraerme con tu sonrisa.', evidence: 'Prueba A: intento pensar en cualquier otra cosa y, de alguna manera, termino pensando en ti.', defense: 'Tu defensa ha sido escuchada. Sin embargo, esa sonrisa acaba de aportar más pruebas.' },
+    { title: 'Aparecer en mi cabeza sin avisar.', evidence: 'Prueba B: una canción, una tontería, un lugar bonito… todo me da ganas de contártelo.', defense: 'El tribunal reconoce que pensar en ti es totalmente voluntario. La acusación sigue en pie.' },
+    { title: 'Hacer que quiera conocerte cada vez más.', evidence: 'Prueba C: todavía me dan curiosidad tus historias, tus sueños y todas esas pequeñas cosas que te hacen ser tú.', defense: 'Objeción anotada. Querer descubrir más de ti parece no tener remedio.' },
+    { title: '¿Hiciste que una canción cambiara de significado?', evidence: 'Prueba D: ahora hay una melodía que escucho y enseguida me hace pensar en ti.', guilty: 'El tribunal ordena que esa canción se escuche, como mínimo una vez, juntitos.', innocent: 'El tocadiscos se niega a declarar. Yo sí confieso que la elegí pensando en ti.' },
+    { title: '¿Me dieron ganas de guardar un asiento para ti?', evidence: 'Prueba E: cuando veo un lugar bonito, ya estoy imaginando cómo sería ir contigo.', guilty: 'Se reserva el asiento de al lado. La fecha queda a cargo de los dos.', innocent: 'Se archiva el cargo. La invitación, por si acaso, sigue abierta.' },
+    { title: '¿Volviste más bonita la espera de Navidad?', evidence: 'Prueba F: nunca había tenido tantas ganas de que llegara una semana concreta de diciembre.', guilty: 'Consta en actas que la ilusión empezó antes de encender las luces.', innocent: 'Las luces navideñas se llevan el crédito. Tú te quedas con mi sonrisa.' },
+    { title: '¿Me haces sonreír por cosas pequeñitas?', evidence: 'Prueba G: me descubro recordando una frase tuya en medio de un día perfectamente normal.', guilty: 'Se acepta como prueba esa sonrisa boba que me sale sin aviso.', innocent: 'Absuelta por falta de pruebas. Por desgracia, mi cara acaba de delatarme.' },
+    { title: '¿Quieres ser mi cómplice en otra aventura?', evidence: 'Prueba H: aún nos quedan lugares, sabores y primeras veces por descubrir.', guilty: 'El tribunal aprueba la complicidad. El primer paso será elegir un día y ver adónde nos lleva.', innocent: 'Se respeta tu declaración. Honorable Miau deja dos tazas de chocolate por si cambias de idea.' },
+  ],
+  verdict: 'Culpable de gustarme más de la cuenta. La sentencia: seguir compartiendo risas, abrazos y momentos bonitos conmigo.',
+  photos: [
+    { src: './assets/Photos/WhatsApp Image 2026-12-17 at 10.50.25 AM.jpeg', alt: 'Primera foto del álbum de recuerdos', caption: 'Qué bonito coincidir', back: 'Hay instantes que duran poquito y se quedan muchísimo. Tú haces que me den ganas de guardarlos.', tone: 'rose' },
+    { src: './assets/Photos/WhatsApp Image 2026-12-17 at 10.50.25 AM8.jpeg', alt: 'Segunda foto del álbum de recuerdos', caption: 'Mi lugar favorito', back: 'A veces mi lugar favorito no tiene una dirección. Tiene tu compañía.', tone: 'forest' },
+    { src: './assets/Photos/WhatsApp Image 2026-12-17 at 10.50.25 AMj.jpeg', alt: 'Tercera foto del álbum de recuerdos', caption: 'Una pequeña eternidad', back: 'Si pudiera guardar algo de cada día, elegiría esos ratitos que me hacen pensar en ti.', tone: 'gold' },
+    { src: './assets/Photos/WhatsApp Image 2026-12-17 at 10.50.25 AMo.jpeg', alt: 'Cuarta foto del álbum de recuerdos', caption: 'Y otro ratito contigo', back: 'Me gustaría que todavía nos quedaran muchas fotos por tomar y muchas historias por recordar.', tone: 'blue' },
+  ],
+  letters: [
+    { title: 'Algo que admiro de ti', text: 'Quiero seguir descubriendo tu manera de ver el mundo. Escucharte hablar de lo que te importa y aprender a mirar un poquito a través de tus ojos.' },
+    { title: 'Un detalle que siempre noto', text: 'Me gustan esas pequeñas cosas que haces sin darte cuenta. Las que no necesitan una ocasión especial para alegrarme el día.' },
+    { title: 'Algo que quizá no te digo', text: 'No siempre encuentro las palabras exactas, pero me hace ilusión tenerte en mi vida. Incluso en los días más normales, hablar contigo puede cambiarme el ánimo.' },
+    { title: 'Lo que me gustaría contigo', text: 'No tengo un itinerario perfecto. Me basta con la idea de seguir conociéndote, compartir cosas nuevas y coleccionar momentos a tu lado.' },
+    { title: 'Un pensamiento pequeñito', text: 'A veces me descubro queriendo contarte algo que acaba de pasar. Me gusta que te hayas vuelto esa persona en la que pienso cuando quiero compartir una sonrisa.' },
+    { title: 'Por si hoy lo necesitas', text: 'Ojalá hoy te trates con la misma ternura con la que me nace pensar en ti. No tienes que tener todo resuelto para merecer un día bonito.' },
+    { title: 'Mi plan sin itinerario', text: 'Me gustaría conocer nuevos lugares contigo, probar cosas que no sepamos pronunciar y volver con una anécdota de esas que solo nosotros entendamos.' },
+    { title: 'Entre tanta gente', text: 'Qué curioso que, entre tantas personas y tantas posibilidades, a mí me haga ilusión coincidir contigo.' },
+    { title: 'Una pequeña confesión', text: 'Sí, hay veces en las que sonrío mirando el celular. Y sí, algunas tienen mucho que ver contigo.' },
+    { title: 'Para un día cualquiera', text: 'Me gustaría que también tuviéramos recuerdos de días que parecían normales: una charla larga, una comida improvisada, un paseo sin prisa.' },
+    { title: 'Algo que quiero guardar', text: 'No quiero correr para saltarme las partes sencillas. Me hace ilusión descubrirte despacio y prestar atención a los detalles.' },
+    { title: 'La última gotita de correo', text: 'Si abriste todas estas cartas, ya sabes mi pequeño secreto: tenía muchas ganas de hacerte sonreír. Y todavía me quedan muchas más.' },
+    { title: 'Debajo del muérdago', text: 'Si nos encontráramos debajo de un muérdago, primero te preguntaría si puedo darte un abrazo. La verdad es que me darían ganas incluso sin el muérdago.' },
+    { title: 'Una luz en la ventana', text: 'Entre todas las luces de diciembre, mis favoritas son las de los lugares a los que da gusto volver. Me gustaría que inventáramos uno de esos juntos.' },
+    { title: 'Chocolate para dos', text: 'Me gustaría un diciembre con una taza caliente, una conversación larguísima y cero prisa por levantarme de tu lado.' },
+    { title: 'Un deseo de Navidad', text: 'Para Navidad pediría más oportunidades de compartirte las cosas que me hacen feliz y de conocer las que te hacen feliz a ti.' },
+  ],
+  universe: [
+    { title: 'Perdernos en nuevos lugares', text: 'Me gustaría descubrir lugares contigo. Caminar sin tener todas las respuestas y encontrar rincones que algún día podamos llamar nuestros.', x: 17, y: 24 },
+    { title: 'Probar sabores nuevos', text: 'Pedir algo que nunca hayamos probado, compartir un bocado y reírnos si resulta que no nos gusta nada. O encontrar nuestra nueva comida favorita.', x: 47, y: 15 },
+    { title: 'Vivir primeras veces', text: 'Animarnos a experiencias nuevas, aunque nos dé un poquito de nervios. Descubrir que algunas cosas se disfrutan más si las intentamos juntos.', x: 79, y: 30 },
+    { title: 'Disfrutar lo sencillo', text: 'Una conversación larga, un paseo sin prisa, un día cualquiera. Me gustaría que también hubiera espacio para lo bonito que no necesita un gran plan.', x: 26, y: 67 },
+    { title: 'Seguir descubriéndote', text: 'Escuchar más historias tuyas, conocer otras versiones de ti y sorprendernos con todo lo que todavía nos falta por compartir.', x: 67, y: 70 },
+  ],
+  treasure: [
+    { question: 'A veces no necesita palabras. Basta ponerla y pensar en alguien. ¿Qué es?', answers: ['cancion', 'una cancion', 'musica', 'la musica'], hint: 'La primera sorpresa del calendario tiene una.', reward: 'QUÉ' },
+    { question: 'Guardan instantes que podemos volver a mirar. ¿Qué son?', answers: ['fotos', 'fotografias', 'las fotos', 'una foto', 'foto', 'recuerdos'], hint: 'El día 21 está lleno de ellas.', reward: 'BONITO' },
+    { question: 'El día 23 construimos uno con estrellas y cosas por compartir. ¿Qué es?', answers: ['universo', 'un universo', 'nuestro universo', 'cielo', 'un cielo'], hint: 'Es enorme, pero en el nuestro cabemos los dos.', reward: 'COINCIDIR' },
+  ],
+  treasureEnding: 'Qué bonito coincidir. Hoy encontraste tres palabras, pero yo encontré una razón más para hacerte sonreír. Guarda esta sensación: mañana queda un último sobre.',
+  finalLetter: [
+    'Si llegaste hasta aquí, ya abriste siete pedacitos de lo que siento por ti.',
+    'Quise hacerte algo que pudieras descubrir despacio. Una canción, unas risas, recuerdos y ese pequeño universo de cosas que me gustaría vivir contigo.',
+    'No sé cuántos lugares conoceremos ni cuántas historias nos esperan. Pero me hace mucha ilusión imaginar que habrá más momentos para compartir contigo.',
+    'Gracias por estar en mi diciembre. Ojalá esta pequeña sorpresa te haya hecho sonreír tanto como a mí me hizo ilusión prepararla.',
+  ],
+  signature: 'Con mucho cariño, yo.',
+  finalReveal: 'Mi deseo para esta Navidad: seguir sumando momentos contigo. Sin prisa, con ganas y con mucho cariño.',
+  // Opcional: './assets/mi-voz.mp3'. El audio solo se reproduce al pulsar.
+  voice: '',
+};
