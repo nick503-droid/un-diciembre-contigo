@@ -380,6 +380,13 @@
 .tree-tools-footer {display:flex;justify-content:space-between;align-items:center;gap:9px;flex-wrap:wrap;padding:12px 20px;border-top:1px solid #d7ba9c;background:#eedcc2}
 .tree-tools-footer p {margin:0;width:100%;font-size:.8rem}
 .tree-preview-link {color:#6c2b40;font-weight:750;font-size:.84rem}
+#tree-reset {color:#7b3044;border-color:#b98989}
+.tree-reset-dialog {padding:17px 20px 20px;border-top:1px solid #cfa994;background:#fff2dc}
+.tree-reset-dialog h2 {font-size:clamp(1.3rem,4.5vw,1.6rem);line-height:1.18;margin:0 0 10px;color:#4d2d34}
+.tree-reset-dialog p {color:#5e4142;margin:0 0 20px}
+.tree-reset-actions {display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap}
+.tree-reset-actions button {font:inherit;font-size:.91rem;font-weight:800;border-radius:6px;padding:8px 13px;min-height:44px;border:1px solid #b98989;background:#fff2db;color:#60343e;cursor:pointer;touch-action:manipulation}
+.tree-reset-actions #tree-reset-accept {background:#813449;border-color:#813449;color:#fff7e5}
 @media (max-width:760px) {
   .tree-world {padding:23px 15px 32px}
   .tree-studio {grid-template-columns:minmax(0,1fr)}
