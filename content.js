@@ -64,12 +64,12 @@ export const content = {
   treasure: [
     { question: 'A veces no necesita palabras. Basta ponerla y pensar en alguien. ¿Qué es?', answers: ['cancion', 'una cancion', 'musica', 'la musica'], hint: 'La primera sorpresa del calendario tiene una.', reward: 'QUÉ' },
     { question: 'Guardan instantes que podemos volver a mirar. ¿Qué son?', answers: ['fotos', 'fotografias', 'las fotos', 'una foto', 'foto', 'recuerdos'], hint: 'El día 21 está lleno de ellas.', reward: 'BONITO' },
-    { question: 'El día 23 construimos uno con estrellas y cosas por compartir. ¿Qué es?', answers: ['universo', 'un universo', 'nuestro universo', 'cielo', 'un cielo'], hint: 'Es enorme, pero en el nuestro cabemos los dos.', reward: 'COINCIDIR' },
+    { question: 'El día 23 lo decoramos con luces, esferas y una estrella en la punta. ¿Qué es?', answers: ['arbol', 'árbol', 'arbolito', 'arbol de navidad', 'árbol de Navidad'], hint: 'Nuestros dos gatitos están al pie.', reward: 'COINCIDIR' },
   ],
   treasureEnding: 'Qué bonito coincidir. Hoy encontraste tres palabras, pero yo encontré una razón más para hacerte sonreír. Guarda esta sensación: mañana queda un último sobre.',
   finalLetter: [
     'Si llegaste hasta aquí, ya abriste siete pedacitos de lo que siento por ti.',
-    'Quise hacerte algo que pudieras descubrir despacio. Una canción, unas risas, recuerdos y ese pequeño universo de cosas que me gustaría vivir contigo.',
+    'Quise hacerte algo que pudieras descubrir despacio. Una canción, unas risas, recuerdos y nuestro primer arbolito, decorado por ti.',
     'No sé cuántos lugares conoceremos ni cuántas historias nos esperan. Pero me hace mucha ilusión imaginar que habrá más momentos para compartir contigo.',
     'Gracias por estar en mi diciembre. Ojalá esta pequeña sorpresa te haya hecho sonreír tanto como a mí me hizo ilusión prepararla.',
   ],
